@@ -1,0 +1,2 @@
+loan_id,learner_code,school_code,week,book_code,first_loan,return_status,barrier_code
+BL-001,L02,S1,2,B018,yes,extended,return_schedule
